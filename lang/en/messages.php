@@ -1,0 +1,23 @@
+<?php
+return [
+'dashboard_title' => 'Factory Power Monitoring System',
+'total_devices' => 'Total Devices',
+'running' => 'Running',
+'stopped' => 'Stopped',
+'search_placeholder' => 'Search devices...',
+'filter_all' => 'Filter: All',
+'filter_running' => 'Filter: Running',
+'filter_stop' => 'Filter: Stopped',
+'refresh' => 'Refresh',
+'add_new' => 'Add New',
+'voltage' => 'Voltage',
+'current' => 'Current',
+'power' => 'Power',
+'usage_day' => 'Daily Usage',
+'usage_month' => 'Monthly Usage',
+'usage_year' => 'Yearly Usage',
+'total_energy' => 'Total Energy',
+'active_power' => 'Active Power (Pt)',
+'no_data' => 'No Data',
+'no_data_sub' => 'Please check SQL Server connection or refresh the page.',
+];
